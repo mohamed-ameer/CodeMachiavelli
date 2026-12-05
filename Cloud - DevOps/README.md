@@ -21,6 +21,7 @@
 - [Devops Training 43 sessions](https://www.youtube.com/playlist?list=PLVBwYECZ22gkRPAVeYvT7IScEV2avJ-r0)
 
 #### AWS
+- [AWS Emulator](https://aws.amazon.com/products/developer-tools/emulator/)
 - [AWS Zero to Hero - AWS Simplified](https://www.youtube.com/playlist?list=PLdpzxOOAlwvLNOxX0RfndiYSt1Le9azze)
 - [AWS SAA-C02 - كورس كامل بالعربي مع المهندس عيسى أبو شريف](https://www.youtube.com/playlist?list=PLOoZRfEtk6kWSM_l9xMjDh-_MJXl03-pf)
 - [AWS Tutorial - تعلم الحوسبة السحابية من الصفر للاحتراف](https://www.youtube.com/playlist?list=PLVaP8SbYAAiuis27otHZMnlYZ76Eq4Xe8)
