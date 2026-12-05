@@ -2,6 +2,10 @@
 
 ## Courses
 
+### AI Engineering
+- [
+مبادرة هندسة الذكاء الاصطناعي](https://aibdaya.com/)
+
 ### Prompt Engineering:
 
 **fundamentals:**
@@ -15,6 +19,7 @@
 - [54 Days of AI Agents by Durga Sir](https://www.youtube.com/playlist?list=PLd3UqWTnYXOn5sLxrwSCIQrrbNoKV22HS)
 - [46 Days Claude AI Mastery - Build AI Agents & Smart Automations tutorials by Mr. DURGA](https://www.youtube.com/playlist?list=PLg0mKOf4Z3XcHgnB01vDqrNh7mt54Vp9G)
 - [Mastering OpenAI Codex, Work & Custom GPTs by Mr. DURGA](https://www.youtube.com/playlist?list=PLI7xEYXD8JT0)
+- [كلود من الصفر: شرح شامل للمبرمج وغير المبرمج في ساعتين | Claude](https://www.youtube.com/watch?v=T-5AMwyvrw4&list=LL&index=7)
 
 ---
 
