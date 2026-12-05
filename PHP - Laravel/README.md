@@ -6,6 +6,9 @@
 
 1. **PHP - Laravel**
 
+- [Build Your Own PHP Framework (recommended)](https://codecourse.com/courses/build-a-php-framework)
+- [PHP Laravel 9 Course: Multi-Vendor Store Example (recommended)](https://www.youtube.com/playlist?list=PL13Ag2mfco64zMLcFjPb5GVWCu-OAjTrx)
+- [Mohammed Safadi](https://www.youtube.com/@MohammedSafadi/courses)
 - [PHP crash course](https://www.youtube.com/watch?v=zZ6vybT1HQs)
 - [Laravel ITI](https://drive.google.com/drive/folders/1Oe6fEbhPYEeSz7RsmS126OW9EHUO3cze?direction=a)
 - [Laravel crash course by tarmeez academy](https://www.youtube.com/watch?v=v6Vtn84gvzU&t=12493s)
