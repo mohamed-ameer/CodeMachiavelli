@@ -18,6 +18,7 @@
 **I recommend you to build simple website ysing native php before using framework**
 - [php with mysql](https://www.youtube.com/@firefoxegyweb/playlists)
 - [PHP and MySQL Website Development](https://www.youtube.com/playlist?list=PLSXDqiI4sC5OfANYZErFWnggPxNoVcEvh)
+- [Building a Laravel App Live](https://www.youtube.com/playlist?list=PLcjapmjyX17gCa-eo19wDXf3fD7H48NP5)
 
 ---
 
